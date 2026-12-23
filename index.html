@@ -23,9 +23,7 @@
       --max: 1160px;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     html {
       scroll-behavior: smooth;
@@ -40,9 +38,7 @@
       line-height: 1.7;
     }
 
-    a {
-      color: inherit;
-    }
+    a { color: inherit; }
 
     .wrap {
       width: min(var(--max), calc(100% - 48px));
@@ -84,9 +80,7 @@
       font-size: 1.35rem;
     }
 
-    .brand span {
-      color: var(--blue);
-    }
+    .brand span { color: var(--blue); }
 
     .nav-links {
       display: flex;
@@ -101,12 +95,9 @@
       text-decoration: none;
     }
 
-    .nav-links a:hover {
-      color: var(--blue);
-    }
+    .nav-links a:hover { color: var(--blue); }
 
-    .nav-cta,
-    .button {
+    .nav-cta, .button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -117,14 +108,12 @@
       transition: .2s ease;
     }
 
-    .nav-cta,
-    .button.primary {
+    .nav-cta, .button.primary {
       background: var(--blue);
       color: white;
     }
 
-    .nav-cta:hover,
-    .button.primary:hover {
+    .nav-cta:hover, .button.primary:hover {
       background: #193B7B;
       transform: translateY(-2px);
     }
@@ -148,9 +137,7 @@
       font-weight: 800;
     }
 
-    h1, h2, h3, p {
-      margin-top: 0;
-    }
+    h1, h2, h3, p { margin-top: 0; }
 
     h1 {
       font-size: clamp(3rem, 7vw, 6.2rem);
@@ -200,9 +187,7 @@
       font-size: .88rem;
     }
 
-    section {
-      padding: 92px 0;
-    }
+    section { padding: 92px 0; }
 
     .section-head {
       max-width: 750px;
@@ -216,9 +201,7 @@
 
     /* SERVICES */
 
-    .services {
-      background: var(--soft);
-    }
+    .services { background: var(--soft); }
 
     .grid {
       display: grid;
@@ -241,9 +224,7 @@
       letter-spacing: .12em;
     }
 
-    .service h3 {
-      margin: 16px 0 12px;
-    }
+    .service h3 { margin: 16px 0 12px; }
 
     .service p {
       color: var(--muted);
@@ -257,14 +238,10 @@
       color: white;
     }
 
-    .stories .eyebrow {
-      color: #C4D6C9;
-    }
+    .stories .eyebrow { color: #C4D6C9; }
 
     .stories .section-intro,
-    .story-copy {
-      color: rgba(255,255,255,.82);
-    }
+    .story-copy { color: rgba(255,255,255,.82); }
 
     .story-grid {
       display: grid;
@@ -273,9 +250,7 @@
       align-items: start;
     }
 
-    .story-copy {
-      font-size: 1.08rem;
-    }
+    .story-copy { font-size: 1.08rem; }
 
     .story-statement {
       padding: 35px;
@@ -293,13 +268,9 @@
       color: var(--ink);
     }
 
-    .community .eyebrow {
-      color: var(--green);
-    }
+    .community .eyebrow { color: var(--green); }
 
-    .community .section-intro {
-      color: var(--muted);
-    }
+    .community .section-intro { color: var(--muted); }
 
     .community-grid {
       display: grid;
@@ -326,13 +297,9 @@
 
     /* LEARNING */
 
-    .learn {
-      background: var(--blue-light);
-    }
+    .learn { background: var(--blue-light); }
 
-    .learn .eyebrow {
-      color: var(--blue);
-    }
+    .learn .eyebrow { color: var(--blue); }
 
     .learn-panel {
       padding: 40px;
@@ -341,15 +308,11 @@
       border-left: 4px solid var(--blue);
     }
 
-    .learn-panel p {
-      color: #555954;
-    }
+    .learn-panel p { color: #555954; }
 
     /* GAME */
 
-    .assets {
-      background: var(--paper);
-    }
+    .assets { background: var(--paper); }
 
     .game-card {
       padding: clamp(28px, 5vw, 54px);
@@ -378,11 +341,34 @@
       max-width: 720px;
     }
 
+    .game-frame {
+      width: 100%;
+      height: 1100px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      display: block;
+      background: #1b1046;
+      margin-top: 28px;
+    }
+
+    .game-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .game-open-link {
+      color: var(--blue);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
     /* WORK */
 
-    .work {
-      background: var(--soft);
-    }
+    .work { background: var(--soft); }
 
     .brand-list {
       display: grid;
@@ -405,13 +391,9 @@
 
     /* ABOUT */
 
-    .about {
-      background: var(--paper);
-    }
+    .about { background: var(--paper); }
 
-    .about .eyebrow {
-      color: var(--green);
-    }
+    .about .eyebrow { color: var(--green); }
 
     .about-copy {
       max-width: 780px;
@@ -426,9 +408,7 @@
       color: white;
     }
 
-    .contact .eyebrow {
-      color: #DCE6F8;
-    }
+    .contact .eyebrow { color: #DCE6F8; }
 
     .contact .section-intro {
       color: rgba(255,255,255,.82);
@@ -485,25 +465,15 @@
         gap: 12px;
       }
 
-      .nav-links {
-        gap: 12px 17px;
-      }
+      .nav-links { gap: 12px 17px; }
 
-      .nav-links a {
-        font-size: .82rem;
-      }
+      .nav-links a { font-size: .82rem; }
 
-      .nav-cta {
-        display: none;
-      }
+      .nav-cta { display: none; }
 
-      .hero {
-        padding: 78px 0 70px;
-      }
+      .hero { padding: 78px 0 70px; }
 
-      section {
-        padding: 68px 0;
-      }
+      section { padding: 68px 0; }
 
       .grid,
       .community-grid,
@@ -512,8 +482,10 @@
         grid-template-columns: 1fr;
       }
 
-      .hero-note {
-        margin-top: 48px;
+      .hero-note { margin-top: 48px; }
+
+      .game-frame {
+        height: 1250px;
       }
     }
   </style>
@@ -797,22 +769,39 @@
             iWonderlust Africa / Interactive Experience
           </span>
 
-          <h3>SOKO: The Digital Market Game</h3>
+          <h3>SOKO: The Market Game</h3>
 
           <p>
-            Four agencies, one market, three minutes to pitch.
-            A 30-minute live game that teaches SEO, GEO and
-            social media by playing it, and brings your room together.
-            Opens in your browser, nothing to install.
+            Four teams. Real testers. A chance to test, improve
+            and prove your project in the market. SOKO brings
+            UI/UX, SEO and GEO into a practical, collaborative
+            game. Nothing to install.
           </p>
 
-          <a
-            class="button primary"
-            href="https://iwonderlustafricagames.netlify.app/"
-            target="_blank"
-            rel="noopener noreferrer">
-            Play SOKO ↗
-          </a>
+          <iframe
+            class="game-frame"
+            src="https://iwonderlust-game-soko.netlify.app/"
+            title="SOKO: The Market Game by iWonderlust Africa"
+            loading="lazy"
+            allow="fullscreen"
+            referrerpolicy="strict-origin-when-cross-origin">
+          </iframe>
+
+          <div class="game-actions">
+            <a
+              class="button primary"
+              href="https://iwonderlust-game-soko.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer">
+              Open SOKO in a new tab ↗
+            </a>
+
+            <a
+              class="game-open-link"
+              href="https://iwonderlust-game-soko.netlify.app/">
+              Visit the standalone game
+            </a>
+          </div>
 
         </article>
       </div>
