@@ -3,10 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="iWonderlust Africa helps brands strengthen their discoverability through search engines, SEO, ghostwriting, brand storytelling and digital marketing.">
-  <meta name="theme-color" content="#F8F7F2">
 
-  <title>iWonderlust Africa | Search. Stories. Discoverability.</title>
+  <title>iWonderlust Africa | Digital Marketing. Stories. Impact.</title>
+  <meta name="description" content="iWonderlust Africa helps companies get positioned, discovered and remembered across search, AI answers and social media.">
+  <meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root {
@@ -23,420 +27,352 @@
       --max: 1160px;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 90px;
     }
 
     body {
-      margin: 0;
+      font-family: 'DM Sans', sans-serif;
       background: var(--paper);
       color: var(--ink);
-      font-family: Inter, "Segoe UI", Arial, sans-serif;
-      line-height: 1.7;
+      line-height: 1.6;
     }
 
-    a { color: inherit; }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
     .wrap {
-      width: min(var(--max), calc(100% - 48px));
-      margin: 0 auto;
+      width: min(100% - 48px, var(--max));
+      margin: auto;
     }
-
-    .topline {
-      height: 5px;
-      background: linear-gradient(
-        90deg,
-        var(--blue) 0 50%,
-        var(--green) 50% 100%
-      );
-    }
-
-    /* NAVIGATION */
 
     header {
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      background: rgba(248,247,242,.97);
-      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line);
+      background: var(--paper);
     }
 
     .nav {
-      min-height: 76px;
+      min-height: 82px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 28px;
+      gap: 24px;
     }
 
-    .brand {
-      text-decoration: none;
-      font-weight: 850;
-      letter-spacing: -.06em;
-      font-size: 1.35rem;
+    .logo {
+      font-weight: 700;
+      font-size: 21px;
+      letter-spacing: -1px;
     }
 
-    .brand span { color: var(--blue); }
+    .logo span {
+      color: var(--blue);
+    }
 
-    .nav-links {
+    nav {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
-      gap: 22px;
+      gap: 21px;
+      font-size: 13px;
+      font-weight: 600;
     }
 
-    .nav-links a {
-      font-size: .88rem;
-      font-weight: 650;
-      text-decoration: none;
+    nav a:hover {
+      color: var(--blue);
     }
 
-    .nav-links a:hover { color: var(--blue); }
-
-    .nav-cta, .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid transparent;
-      padding: 12px 20px;
-      text-decoration: none;
-      font-weight: 750;
-      transition: .2s ease;
-    }
-
-    .nav-cta, .button.primary {
+    .nav-cta {
       background: var(--blue);
       color: white;
+      padding: 11px 18px;
+      border-radius: 3px;
     }
 
-    .nav-cta:hover, .button.primary:hover {
-      background: #193B7B;
-      transform: translateY(-2px);
-    }
-
-    .button.secondary {
-      border-color: var(--ink);
-      background: transparent;
-      color: var(--ink);
-    }
-
-    .button.secondary:hover {
-      background: var(--ink);
-      color: white;
+    .hero {
+      padding: 115px 0 105px;
+      border-bottom: 1px solid var(--line);
     }
 
     .eyebrow {
       color: var(--blue);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
       text-transform: uppercase;
-      letter-spacing: .16em;
-      font-size: .72rem;
-      font-weight: 800;
+      margin-bottom: 22px;
     }
 
-    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      line-height: 1.15;
+    }
 
     h1 {
-      font-size: clamp(3rem, 7vw, 6.2rem);
-      line-height: 1.02;
-      letter-spacing: -.075em;
-      max-width: 950px;
-      margin: 22px 0 28px;
+      font-size: clamp(43px, 6vw, 76px);
+      max-width: 850px;
+      letter-spacing: -2px;
     }
 
-    h2 {
-      font-size: clamp(2rem, 4vw, 3.5rem);
-      line-height: 1.08;
-      letter-spacing: -.055em;
-      margin: 12px 0 20px;
-    }
-
-    h3 {
-      font-size: 1.2rem;
-      line-height: 1.25;
-    }
-
-    /* HERO */
-
-    .hero {
-      padding: 120px 0 105px;
-      background: var(--paper);
-    }
-
-    .hero-copy {
-      max-width: 720px;
-      font-size: 1.18rem;
-      color: #555954;
+    .hero p {
+      max-width: 660px;
+      font-size: 18px;
+      color: var(--muted);
+      margin-top: 25px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 32px;
+      gap: 13px;
+      margin-top: 35px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 22px;
+      font-size: 13px;
+      font-weight: 700;
+      border: 1px solid var(--blue);
+      border-radius: 3px;
+      transition: .2s ease;
+    }
+
+    .button.primary {
+      background: var(--blue);
+      color: white;
+    }
+
+    .button.primary:hover {
+      background: var(--green);
+      border-color: var(--green);
+    }
+
+    .button.secondary {
+      color: var(--blue);
+    }
+
+    .button.secondary:hover {
+      background: var(--blue-light);
     }
 
     .hero-note {
-      margin-top: 75px;
-      padding-top: 18px;
+      margin-top: 55px;
+      padding-top: 20px;
       border-top: 1px solid var(--line);
       color: var(--muted);
-      font-size: .88rem;
+      font-size: 13px;
     }
 
-    section { padding: 92px 0; }
+    section {
+      padding: 95px 0;
+      border-bottom: 1px solid var(--line);
+    }
 
     .section-head {
-      max-width: 750px;
-      margin-bottom: 40px;
+      max-width: 720px;
+      margin-bottom: 48px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(34px, 4vw, 49px);
+      letter-spacing: -1px;
     }
 
     .section-intro {
       color: var(--muted);
-      font-size: 1.05rem;
+      margin-top: 17px;
+      font-size: 16px;
+      max-width: 650px;
     }
 
-    /* SERVICES */
-
-    .services { background: var(--soft); }
-
-    .grid {
+    .services-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(2, 1fr);
       gap: 1px;
       background: var(--line);
       border: 1px solid var(--line);
     }
 
     .service {
-      background: var(--white);
-      padding: 34px;
-      min-height: 215px;
+      background: var(--paper);
+      padding: 35px;
+      min-height: 220px;
     }
 
     .service-number {
       color: var(--blue);
-      font-size: .76rem;
-      font-weight: 850;
-      letter-spacing: .12em;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
     }
 
-    .service h3 { margin: 16px 0 12px; }
+    .service h3 {
+      font-size: 27px;
+      margin: 20px 0 12px;
+    }
 
     .service p {
       color: var(--muted);
-      margin-bottom: 0;
+      font-size: 14px;
+      max-width: 450px;
     }
 
-    /* STORYTELLING */
-
-    .stories {
+    .community {
       background: var(--green);
       color: white;
     }
 
-    .stories .eyebrow { color: #C4D6C9; }
-
-    .stories .section-intro,
-    .story-copy { color: rgba(255,255,255,.82); }
-
-    .story-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 65px;
-      align-items: start;
+    .community .eyebrow {
+      color: #B8D0BC;
     }
 
-    .story-copy { font-size: 1.08rem; }
-
-    .story-statement {
-      padding: 35px;
-      background: rgba(255,255,255,.09);
-      border-left: 4px solid var(--blue);
-      font-size: 1.2rem;
-      font-weight: 650;
-      line-height: 1.6;
+    .community .section-intro {
+      color: rgba(255,255,255,.72);
     }
-
-    /* COMMUNITY */
-
-    .community {
-      background: var(--paper);
-      color: var(--ink);
-    }
-
-    .community .eyebrow { color: var(--green); }
-
-    .community .section-intro { color: var(--muted); }
 
     .community-grid {
       display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: 50px;
-      align-items: start;
-    }
-
-    .community-list {
-      display: grid;
-      border-top: 1px solid var(--line);
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      margin-top: 50px;
     }
 
     .community-item {
-      padding: 20px 0;
-      border-bottom: 1px solid var(--line);
+      border-top: 1px solid rgba(255,255,255,.3);
+      padding-top: 22px;
+    }
+
+    .community-item h3 {
+      font-size: 23px;
+      margin-bottom: 12px;
     }
 
     .community-item p {
-      margin: 5px 0 0;
-      color: var(--muted);
-      font-size: .94rem;
+      font-size: 14px;
+      color: rgba(255,255,255,.72);
     }
 
-    /* LEARNING */
-
-    .learn { background: var(--blue-light); }
-
-    .learn .eyebrow { color: var(--blue); }
+    .learn {
+      background: var(--blue-light);
+    }
 
     .learn-panel {
-      padding: 40px;
-      background: var(--white);
-      max-width: 850px;
-      border-left: 4px solid var(--blue);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
     }
 
-    .learn-panel p { color: #555954; }
+    .learn-panel h2 {
+      font-size: clamp(35px, 4vw, 48px);
+      max-width: 600px;
+    }
 
-    /* GAME */
-
-    .assets { background: var(--paper); }
+    .learn-panel p {
+      color: var(--muted);
+      max-width: 560px;
+      margin-top: 18px;
+    }
 
     .game-card {
-      padding: clamp(28px, 5vw, 54px);
-      background: var(--white);
+      background: var(--green-light);
       border: 1px solid var(--line);
+      padding: 45px;
+      max-width: 850px;
     }
 
     .game-label {
-      display: inline-block;
+      display: block;
       color: var(--green);
-      font-size: .72rem;
-      font-weight: 850;
-      letter-spacing: .15em;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
-      margin-bottom: 14px;
+      margin-bottom: 20px;
     }
 
     .game-card h3 {
-      font-size: clamp(1.7rem, 4vw, 2.5rem);
-      letter-spacing: -.05em;
-      margin-bottom: 12px;
+      font-size: clamp(30px, 4vw, 43px);
+      margin-bottom: 18px;
     }
 
     .game-card p {
       color: var(--muted);
-      max-width: 720px;
+      max-width: 680px;
+      margin-bottom: 28px;
     }
 
-    .game-frame {
-      width: 100%;
-      height: 1100px;
-      border: 1px solid var(--line);
-      border-radius: 12px;
-      display: block;
-      background: #1b1046;
-      margin-top: 28px;
-    }
-
-    .game-actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 14px;
-      margin-top: 22px;
-    }
-
-    .game-open-link {
-      color: var(--blue);
-      font-weight: 700;
-      text-decoration: underline;
-      text-underline-offset: 4px;
-    }
-
-    /* WORK */
-
-    .work { background: var(--soft); }
-
-    .brand-list {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0,1fr));
+    .work-list {
       border-top: 1px solid var(--line);
     }
 
-    .brand-list div {
-      padding: 22px 0;
+    .work-item {
+      padding: 21px 0;
       border-bottom: 1px solid var(--line);
-      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      font-weight: 600;
     }
 
-    .brand-list span {
-      display: block;
+    .work-item span {
       color: var(--muted);
-      font-size: .82rem;
-      font-weight: 500;
+      font-size: 13px;
+      font-weight: 400;
     }
 
-    /* ABOUT */
-
-    .about { background: var(--paper); }
-
-    .about .eyebrow { color: var(--green); }
+    .about {
+      background: var(--soft);
+    }
 
     .about-copy {
-      max-width: 780px;
-      font-size: 1.15rem;
-      color: #555954;
+      max-width: 760px;
+      font-size: 19px;
+      color: var(--muted);
+      margin-top: 25px;
     }
-
-    /* CONTACT */
 
     .contact {
       background: var(--blue);
       color: white;
     }
 
-    .contact .eyebrow { color: #DCE6F8; }
+    .contact .eyebrow {
+      color: #D8E2F7;
+    }
 
     .contact .section-intro {
-      color: rgba(255,255,255,.82);
-      max-width: 650px;
+      color: rgba(255,255,255,.8);
     }
 
     .contact-details {
       display: flex;
       flex-wrap: wrap;
-      gap: 18px 42px;
-      margin-top: 34px;
+      gap: 35px;
+      margin-top: 40px;
     }
 
     .contact-details a {
-      color: white;
-      font-size: clamp(1.05rem, 2vw, 1.35rem);
-      font-weight: 750;
-      text-decoration-thickness: 1px;
-      text-underline-offset: 5px;
+      border-bottom: 1px solid rgba(255,255,255,.5);
+      padding-bottom: 5px;
     }
 
-    /* FOOTER */
-
     footer {
-      padding: 28px 0;
+      padding: 30px 0;
       background: var(--ink);
-      color: rgba(255,255,255,.75);
-      font-size: .83rem;
+      color: white;
     }
 
     .footer-inner {
@@ -444,48 +380,64 @@
       justify-content: space-between;
       gap: 20px;
       flex-wrap: wrap;
+      font-size: 12px;
+      color: rgba(255,255,255,.7);
     }
 
-    .footer-tag {
+    footer strong {
       color: white;
-      font-weight: 700;
     }
 
-    /* MOBILE */
+    @media (max-width: 850px) {
+      .nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 0;
+      }
 
-    @media (max-width: 760px) {
+      nav {
+        flex-wrap: wrap;
+        gap: 13px;
+      }
+
+      .community-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
       .wrap {
         width: min(100% - 32px, var(--max));
       }
 
-      .nav {
-        align-items: flex-start;
-        flex-direction: column;
-        padding: 16px 0;
-        gap: 12px;
+      .hero {
+        padding: 80px 0;
       }
 
-      .nav-links { gap: 12px 17px; }
+      section {
+        padding: 70px 0;
+      }
 
-      .nav-links a { font-size: .82rem; }
-
-      .nav-cta { display: none; }
-
-      .hero { padding: 78px 0 70px; }
-
-      section { padding: 68px 0; }
-
-      .grid,
-      .community-grid,
-      .story-grid,
-      .brand-list {
+      .services-grid {
         grid-template-columns: 1fr;
       }
 
-      .hero-note { margin-top: 48px; }
+      .service {
+        padding: 27px;
+      }
 
-      .game-frame {
-        height: 1250px;
+      .game-card {
+        padding: 28px;
+      }
+
+      .contact-details {
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .work-item {
+        flex-direction: column;
+        gap: 5px;
       }
     }
   </style>
@@ -493,28 +445,20 @@
 
 <body>
 
-  <div class="topline"></div>
-
   <header>
     <div class="wrap nav">
+      <a href="#" class="logo">iWonderlust <span>Africa</span></a>
 
-      <a class="brand" href="#home" aria-label="iWonderlust Africa home">
-        <span>i</span>Wonderlust Africa
-      </a>
-
-      <nav class="nav-links" aria-label="Main navigation">
+      <nav>
         <a href="#services">Services</a>
-        <a href="#stories">Stories</a>
         <a href="#community">Community</a>
         <a href="#learn">Learn</a>
-        <a href="#assets">Game</a>
+        <a href="#assets">Assets</a>
         <a href="#work">Work</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
+        <a href="#contact" class="nav-cta">Let's talk</a>
       </nav>
-
-      <a class="nav-cta" href="#contact">Let's talk</a>
-
     </div>
   </header>
 
@@ -522,150 +466,81 @@
 
     <!-- HERO -->
 
-    <section class="hero" id="home">
+    <section class="hero">
       <div class="wrap">
+        <div class="eyebrow">Digital Marketing. Stories. Impact.</div>
 
-        <div class="eyebrow">
-          Digital Marketing. Stories. Impact.
-        </div>
+        <h1>Digital marketing that tells your story and gets you found.</h1>
 
-        <h1>
-          Digital marketing that assures your discoverability through search engines.
-        </h1>
-
-        <p class="hero-copy">
-          iWonderlust Africa helps brands become easier to find,
-          understand and remember through search engine optimisation,
-          ghostwriting, strategic content and brand storytelling.
+        <p>
+          iWonderlust Africa helps companies get positioned,
+          discovered and remembered across search, AI answers
+          and social media.
         </p>
 
         <div class="hero-actions">
-          <a class="button primary" href="#contact">Work with us</a>
-          <a class="button secondary" href="#services">See what we do</a>
+          <a href="#contact" class="button primary">Work with us</a>
+          <a href="#services" class="button secondary">See what we do</a>
         </div>
 
         <div class="hero-note">
-          Search visibility, thoughtful publishing and stories
-          that give brands a lasting presence.
+          Strategy, storytelling and search visibility for brands
+          building their place in the world.
         </div>
-
       </div>
     </section>
 
     <!-- SERVICES -->
 
-    <section class="services" id="services">
+    <section id="services">
       <div class="wrap">
-
         <div class="section-head">
           <div class="eyebrow">What we do</div>
-
-          <h2>
-            Get found. Tell your story. Build a presence that lasts.
-          </h2>
+          <h2>Strategy first. Then the stories and channels that carry it.</h2>
 
           <p class="section-intro">
-            We bring together search, writing and digital strategy
-            to help businesses communicate their value and reach
-            the audiences looking for them.
+            We help businesses clarify what they offer,
+            communicate it well and become easier to find.
           </p>
         </div>
 
-        <div class="grid">
+        <div class="services-grid">
 
           <article class="service">
             <div class="service-number">01 / SEARCH</div>
-            <h3>SEO &amp; GEO</h3>
+            <h3>SEO & GEO</h3>
             <p>
-              Strengthen your visibility across search engines and
-              AI-powered discovery. Help the right people find your
-              business when they search, ask questions and look for solutions.
+              Be found on Google and inside AI-generated answers,
+              so the right customers meet you when they search and ask.
             </p>
           </article>
 
           <article class="service">
-            <div class="service-number">02 / PUBLISHING</div>
-            <h3>Ghostwriting &amp; Brand Publishing</h3>
+            <div class="service-number">02 / STORY</div>
+            <h3>Brand storytelling</h3>
             <p>
-              Turn your ideas, experiences and expertise into
-              articles, newsletters, opinion pieces and thought
-              leadership content. Your knowledge, thoughtfully
-              written and published under your name.
+              A clear voice and real stories that make people
+              remember who you are and why you matter.
             </p>
           </article>
 
           <article class="service">
-            <div class="service-number">03 / STORY</div>
-            <h3>Brand Storytelling</h3>
+            <div class="service-number">03 / SOCIAL</div>
+            <h3>Social media management</h3>
             <p>
-              Develop narratives that communicate your history,
-              identity, values and contribution. Give people a
-              reason to understand, remember and connect with your brand.
+              Consistent, on-brand content and community management
+              across the platforms your customers use.
             </p>
           </article>
 
           <article class="service">
-            <div class="service-number">04 / STRATEGY</div>
-            <h3>Digital Marketing Strategy</h3>
+            <div class="service-number">04 / DIRECTION</div>
+            <h3>Positioning & consultation</h3>
             <p>
-              Connect your content, platforms and distribution
-              channels to your business objectives. Make sure
-              what you publish reaches the people it is meant for.
+              Sharpen what you offer, who it is for and how you say it,
+              before you spend on ads or content.
             </p>
           </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- STORIES -->
-
-    <section class="stories" id="stories">
-      <div class="wrap">
-
-        <div class="section-head">
-          <div class="eyebrow">The power of stories</div>
-
-          <h2>
-            Stories are how we remember where we came from
-            and imagine where we can go.
-          </h2>
-        </div>
-
-        <div class="story-grid">
-
-          <div class="story-copy">
-            <p>
-              Every brand has a story. The people who built it,
-              the challenges they navigated, the decisions that
-              shaped it and the lessons they gathered along the way.
-            </p>
-
-            <p>
-              Yet so much of this knowledge stays in conversations,
-              memories and experiences that never make it into
-              the public record.
-            </p>
-
-            <p>
-              Through ghostwriting, editorial content and strategic
-              publishing, we help brands capture these narratives
-              and give them a place in the world.
-            </p>
-
-            <p>
-              We believe stories should travel beyond the people
-              who first lived them. They should inform, inspire
-              and give those coming behind us something to learn
-              from and build upon.
-            </p>
-          </div>
-
-          <div class="story-statement">
-            A brand's story is more than a marketing asset.
-            It is a record of ideas, experiences, decisions
-            and possibilities worth passing on.
-          </div>
 
         </div>
       </div>
@@ -674,11 +549,9 @@
     <!-- COMMUNITY -->
 
     <section class="community" id="community">
-      <div class="wrap community-grid">
-
-        <div>
+      <div class="wrap">
+        <div class="section-head">
           <div class="eyebrow">Coming in 2027</div>
-
           <h2>The iWonderlust Community</h2>
 
           <p class="section-intro">
@@ -687,75 +560,67 @@
           </p>
         </div>
 
-        <div class="community-list">
+        <div class="community-grid">
 
-          <div class="community-item">
+          <article class="community-item">
             <h3>Hackathons</h3>
             <p>
               Build tools that change how African brands,
               products and stories reach the people who need them.
             </p>
-          </div>
+          </article>
 
-          <div class="community-item">
+          <article class="community-item">
             <h3>Marketers meet builders</h3>
             <p>
               Strategists and developers in one room,
               learning each other's craft and shipping real ideas.
             </p>
-          </div>
+          </article>
 
-          <div class="community-item">
+          <article class="community-item">
             <h3>Learn by doing</h3>
             <p>
               Practical tutoring woven through every programme,
               so ideas turn into skills.
             </p>
-          </div>
+          </article>
 
         </div>
       </div>
     </section>
 
-    <!-- LEARNING -->
+    <!-- LEARN -->
 
     <section class="learn" id="learn">
       <div class="wrap">
-
-        <div class="section-head">
-          <div class="eyebrow">Learn</div>
-
-          <h2>Digital marketing, taught in the field.</h2>
-
-          <p class="section-intro">
-            Knowledge grows when it is applied.
-          </p>
-        </div>
-
         <div class="learn-panel">
-          <p>
-            Learn digital marketing the way it is really practised:
-            on live projects with real brands, covering strategy,
-            content, search, publishing and the tools behind them.
-          </p>
+          <div>
+            <div class="eyebrow">Learn</div>
+            <h2>Digital marketing, taught in the field.</h2>
+          </div>
 
-          <p style="margin-bottom:0">
-            <strong>Karibu.</strong>
-          </p>
+          <div>
+            <p>
+              Learn digital marketing the way it's really practised:
+              on live projects with real brands, covering strategy,
+              content, search and the tools behind them.
+            </p>
+
+            <p>Karibu.</p>
+          </div>
         </div>
-
       </div>
     </section>
 
-    <!-- GAME -->
+    <!-- ASSETS / SOKO GAME -->
 
-    <section class="assets" id="assets">
+    <section id="assets">
       <div class="wrap">
 
         <div class="section-head">
-          <div class="eyebrow">Our game</div>
-
-          <h2>Learning digital marketing through play.</h2>
+          <div class="eyebrow">Assets</div>
+          <h2>Tools and experiences for digital marketers.</h2>
 
           <p class="section-intro">
             Explore SOKO, our browser-based game for learning
@@ -766,86 +631,63 @@
         <article class="game-card">
 
           <span class="game-label">
-            iWonderlust Africa / Interactive Experience
+            iWonderlust Africa / Game
           </span>
 
-          <h3>SOKO: The Market Game</h3>
+          <h3>SOKO: The Digital Market Game</h3>
 
           <p>
-            Four teams. Real testers. A chance to test, improve
-            and prove your project in the market. SOKO brings
-            UI/UX, SEO and GEO into a practical, collaborative
-            game. Nothing to install.
+            Four agencies, one market, three minutes to pitch.
+            A 30-minute live game that teaches SEO, GEO and social
+            media by playing it, and brings your room together.
+            Opens in your browser, nothing to install.
           </p>
 
-          <iframe
-            class="game-frame"
-            src="https://iwonderlust-game-soko.netlify.app/"
-            title="SOKO: The Market Game by iWonderlust Africa"
-            loading="lazy"
-            allow="fullscreen"
-            referrerpolicy="strict-origin-when-cross-origin">
-          </iframe>
-
-          <div class="game-actions">
-            <a
-              class="button primary"
-              href="https://iwonderlust-game-soko.netlify.app/"
-              target="_blank"
-              rel="noopener noreferrer">
-              Open SOKO in a new tab ↗
-            </a>
-
-            <a
-              class="game-open-link"
-              href="https://iwonderlust-game-soko.netlify.app/">
-              Visit the standalone game
-            </a>
-          </div>
+          <a
+            class="button primary"
+            href="https://iwonderlust-game-soko.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Play SOKO ↗
+          </a>
 
         </article>
+
       </div>
     </section>
 
     <!-- WORK -->
 
-    <section class="work" id="work">
+    <section id="work">
       <div class="wrap">
-
         <div class="section-head">
           <div class="eyebrow">Work</div>
-
           <h2>Brands we've worked with.</h2>
-
-          <p class="section-intro">
-            Some of the organisations and businesses
-            we've contributed to through digital work.
-          </p>
         </div>
 
-        <div class="brand-list">
+        <div class="work-list">
 
-          <div>
+          <div class="work-item">
             Giloil
             <span>2026</span>
           </div>
 
-          <div>
+          <div class="work-item">
             Bridgan Schools
             <span>2024–2025</span>
           </div>
 
-          <div>
+          <div class="work-item">
             Speedex Marketing
             <span>2024–2025</span>
           </div>
 
-          <div>
+          <div class="work-item">
             Mount Kenya Wildlife Estate
             <span>2024–2025</span>
           </div>
 
-          <div>
+          <div class="work-item">
             BabyFace Artistry
             <span>2024–2025</span>
           </div>
@@ -858,28 +700,15 @@
 
     <section class="about" id="about">
       <div class="wrap">
+        <div class="eyebrow">About</div>
 
-        <div class="section-head">
-          <div class="eyebrow">About iWonderlust Africa</div>
-
-          <h2>
-            Driven by the knowing that stories make the world go round.
-          </h2>
-        </div>
+        <h2>Driven by the knowing that stories make the world go round.</h2>
 
         <p class="about-copy">
-          Founded in 2024, iWonderlust Africa works at the
-          intersection of digital marketing, search discoverability
-          and storytelling.
-
-          We believe that good marketing goes beyond visibility.
-          It is about helping people find useful information,
-          understand businesses and encounter stories worth remembering.
-
-          We work with brands to build their digital presence
-          and make their knowledge accessible to the world.
+          iWonderlust Africa was founded in 2024. We believe
+          good marketing is good storytelling with a plan behind it,
+          and that Africa's brands deserve both.
         </p>
-
       </div>
     </section>
 
@@ -887,32 +716,24 @@
 
     <section class="contact" id="contact">
       <div class="wrap">
-
         <div class="eyebrow">Contact</div>
 
         <h2>Let's build something people remember.</h2>
 
         <p class="section-intro">
-          Tell us about your company, your ideas or what
-          you'd like to achieve. Reach us directly by phone or email.
+          Tell us about your company, your ideas or what you'd like
+          to achieve. Reach us directly by phone or email.
         </p>
 
         <div class="contact-details">
-
-          <a href="tel:+254115687288">
-            +254 115 687 288
-          </a>
+          <a href="tel:+254115687288">+254 115 687 288</a>
 
           <a href="mailto:iwonderlustafrica@gmail.com">
             iwonderlustafrica@gmail.com
           </a>
 
+          <span>Nairobi, Kenya</span>
         </div>
-
-        <p style="margin:32px 0 0; color:rgba(255,255,255,.78)">
-          Nairobi, Kenya
-        </p>
-
       </div>
     </section>
 
@@ -922,15 +743,9 @@
 
   <footer>
     <div class="wrap footer-inner">
-
-      <div>
-        © 2026 iWonderlust Africa · Nairobi, Kenya
-      </div>
-
-      <div class="footer-tag">
-        Digital Marketing. Stories. Impact.
-      </div>
-
+      <strong>iWonderlust Africa</strong>
+      <span>© 2026 iWonderlust Africa · Nairobi, Kenya</span>
+      <span>Digital Marketing. Stories. Impact.</span>
     </div>
   </footer>
 
