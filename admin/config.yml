@@ -1,0 +1,74 @@
+backend:
+  name: github
+  repo: Lajiiri/iWonderlust-Africa
+  branch: main
+
+site_url: https://iwonderlust-africa.netlify.app
+display_url: https://iwonderlust-africa.netlify.app
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+publish_mode: simple
+
+collections:
+  - name: "blog"
+    label: "Blog Articles"
+    label_singular: "Article"
+    folder: "content/posts"
+    create: true
+    delete: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+
+    fields:
+      - label: "Title"
+        name: "title"
+        widget: "string"
+
+      - label: "Publication Date"
+        name: "date"
+        widget: "datetime"
+
+      - label: "Author"
+        name: "author"
+        widget: "string"
+        default: "iWonderlust Africa"
+
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        options:
+          - "Digital & Technology"
+          - "Business & Ideas"
+          - "Africa & Culture"
+          - "Perspectives"
+
+      - label: "Short Description"
+        name: "description"
+        widget: "text"
+
+      - label: "Featured Image"
+        name: "featured_image"
+        widget: "image"
+        required: false
+
+      - label: "Tags"
+        name: "tags"
+        widget: "list"
+        required: false
+
+      - label: "SEO Title"
+        name: "seo_title"
+        widget: "string"
+        required: false
+
+      - label: "SEO Description"
+        name: "seo_description"
+        widget: "text"
+        required: false
+
+      - label: "Article Content"
+        name: "body"
+        widget: "markdown"
